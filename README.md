@@ -222,9 +222,9 @@ else:
 
 ![Output image](output_4_0.png)
 ![Output image](output_7_0.png)
-![Output image](output_11_0.png)
-![Output image](output_15_0.png)
-![Output image](output_18_0.png)
+![Output image](output_11_1.png)
+![Output image](output_15_1.png)
+![Output image](output_18_1.png)
 ![Output image](output_32_0.png)
 
 ---
