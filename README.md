@@ -30,39 +30,39 @@ Jupyter Notebook or Python IDE (VS Code / PyCharm)
 ##  Algorithm
 
 I. Load and Display Images
-Import the required libraries: NumPy, OpenCV, and Matplotlib.
-Load grayscale images using cv2.imread() with flag 0.
-Display the images using plt.imshow() with cmap='gray'.
+- Import the required libraries: NumPy, OpenCV, and Matplotlib.
+- Load grayscale images using cv2.imread() with flag 0.
+- Display the images using plt.imshow() with cmap='gray'.
 
 II. Load Haar Cascade Classifiers
-Load the pre-trained Haar Cascade XML files for face detection and eye detection.
-Initialize the classifiers using cv2.CascadeClassifier().
+- Load the pre-trained Haar Cascade XML files for face detection and eye detection.
+- Initialize the classifiers using cv2.CascadeClassifier().
 
 III. Perform Face Detection in Images
-Define a function named detect_face() that creates a copy of the input image.
-Use face_cascade.detectMultiScale() to detect faces.
-Draw white rectangles around the detected faces with thickness 10.
-Return the processed image containing the detected faces.
+- Define a function named detect_face() that creates a copy of the input image.
+- Use face_cascade.detectMultiScale() to detect faces.
+- Draw white rectangles around the detected faces with thickness 10.
+- Return the processed image containing the detected faces.
 
 IV. Perform Eye Detection in Images
-Define a function named detect_eyes() that creates a copy of the input image.
-Use eye_cascade.detectMultiScale() to detect eyes.
-Draw white rectangles around the detected eyes with thickness 10.
-Return the processed image containing the detected eyes.
+- Define a function named detect_eyes() that creates a copy of the input image.
+- Use eye_cascade.detectMultiScale() to detect eyes.
+- Draw white rectangles around the detected eyes with thickness 10.
+- Return the processed image containing the detected eyes.
 
 V. Display Detection Results on Images
-Call the detect_face() or detect_eyes() function on the loaded images.
-Display the processed images using plt.imshow() with cmap='gray'.
-Highlight the detected regions using rectangular bounding boxes.
+- Call the detect_face() or detect_eyes() function on the loaded images.
+- Display the processed images using plt.imshow() with cmap='gray'.
+- Highlight the detected regions using rectangular bounding boxes.
 
 VI. Perform Real-Time Face Detection Using Webcam
-Capture video from the webcam using cv2.VideoCapture(0).
-Create a loop to continuously read frames from the webcam.
-Apply the detect_face() function to each video frame.
-Display the video frames with rectangles around detected faces.
-Press the ESC key (key code 27) to exit the loop.
-Release the video capture using cap.release().
-Close all OpenCV windows using cv2.destroyAllWindows().
+- Capture video from the webcam using cv2.VideoCapture(0).
+- Create a loop to continuously read frames from the webcam.
+- Apply the detect_face() function to each video frame.
+- Display the video frames with rectangles around detected faces.
+- Press the ESC key (key code 27) to exit the loop.
+- Release the video capture using cap.release().
+- Close all OpenCV windows using cv2.destroyAllWindows().
    
 ---
 
